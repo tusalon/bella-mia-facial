@@ -1,0 +1,22 @@
+{
+  "name": "Bella Mía Facial",
+  "short_name": "Bella",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/bella-mia-facial/",
+  "scope": "/bella-mia-facial/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/bella-mia-facial/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/bella-mia-facial/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
